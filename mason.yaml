@@ -1,0 +1,5 @@
+bricks:
+  feature:
+    path: bricks/feature
+  flutter_arch_template:
+    path: bricks/flutter_arch_template

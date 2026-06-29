@@ -1,0 +1,12 @@
+name: feature
+description: Feature-first Flutter module with api, di, entity, bloc, widgets, and barrel export.
+version: 0.1.0
+
+environment:
+  mason: ">=0.1.0-dev.60 <0.2.0"
+
+vars:
+  feature_name:
+    type: string
+    description: Feature name.
+    prompt: Feature name?

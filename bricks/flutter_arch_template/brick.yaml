@@ -1,0 +1,6 @@
+name: flutter_arch_template
+description: Flutter app architecture template with core API infrastructure, DI, router, theme, and starter screen.
+version: 0.1.0
+
+environment:
+  mason: ">=0.1.0-dev.60 <0.2.0"
